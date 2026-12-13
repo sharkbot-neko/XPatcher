@@ -3,6 +3,7 @@ import type { PatchDefinition } from "../shared/patch.js";
 import { tweetFontPatch } from "./appearance/tweet-font.js";
 import { hidePromotedPatch } from "./timeline/hide-promoted.js";
 import { muteKeywordsPatch } from "./timeline/mute-keywords.js";
+import { newPostButtonPatch } from "./timeline/new-post-button.js";
 
 /**
  * 登録されているパッチの一覧。
@@ -18,6 +19,7 @@ import { muteKeywordsPatch } from "./timeline/mute-keywords.js";
 export const PATCHES: readonly PatchDefinition[] = [
     hidePromotedPatch,
     muteKeywordsPatch,
+    newPostButtonPatch,
     tweetFontPatch,
 ];
 
