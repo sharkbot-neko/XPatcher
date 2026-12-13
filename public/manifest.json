@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "X Patcher",
+  "version": "1.0.0",
+  "description": "Xに便利機能を追加します。",
+  "content_scripts": [
+    {
+      "matches": ["https://x.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
