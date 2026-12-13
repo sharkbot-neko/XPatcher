@@ -3,10 +3,16 @@
   "name": "X Patcher",
   "version": "1.0.0",
   "description": "Xに便利機能を追加します。",
+  "permissions": ["storage"],
+  "action": {
+    "default_title": "X Patcher",
+    "default_popup": "popup.html"
+  },
   "content_scripts": [
     {
       "matches": ["https://x.com/*"],
-      "js": ["content.js"]
+      "js": ["content.js"],
+      "run_at": "document_idle"
     }
   ]
 }

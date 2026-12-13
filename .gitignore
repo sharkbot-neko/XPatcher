@@ -83,6 +83,9 @@ out
 dist
 .output
 
+# tsc の中間出力
+.build
+
 # NitroJS
 .nitro/
 

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ja">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>X Patcher</title>
+        <link rel="stylesheet" href="popup.css" />
+    </head>
+    <body>
+        <div class="app">
+            <header class="app-header">
+                <div class="brand">
+                    <span class="brand-mark" aria-hidden="true">X</span>
+                    <div class="brand-text">
+                        <h1>X Patcher</h1>
+                        <p id="enabled-summary" class="brand-sub">読み込み中...</p>
+                    </div>
+                </div>
+            </header>
+
+            <div class="app-body">
+                <nav
+                    id="category-nav"
+                    class="category-nav"
+                    aria-label="カテゴリ"
+                ></nav>
+
+                <main id="content" class="content">
+                    <section
+                        id="view-list"
+                        class="view"
+                        aria-label="パッチ一覧"
+                    >
+                        <header class="view-head">
+                            <h2 id="category-title"></h2>
+                            <p id="category-description"></p>
+                        </header>
+                        <div id="patch-list" class="patch-list"></div>
+                    </section>
+
+                    <section
+                        id="view-detail"
+                        class="view"
+                        aria-label="パッチ設定"
+                        hidden
+                    ></section>
+                </main>
+            </div>
+        </div>
+
+        <div
+            id="toast"
+            class="toast"
+            role="status"
+            aria-live="polite"
+            hidden
+        ></div>
+
+        <script src="popup.js" defer></script>
+    </body>
+</html>
