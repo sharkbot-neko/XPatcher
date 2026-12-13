@@ -280,7 +280,7 @@ function renderList(): void {
                 PATCHES.length === 0
                     ? "パッチが登録されていません"
                     : "このカテゴリにはパッチがありません",
-                "src/patches/index.ts にパッチを追加すると、ここに表示されます。"
+                "パッチが追加されるまでお待ちください。"
             )
         );
         return;
@@ -455,7 +455,7 @@ function renderDetail(): void {
         settingsSection,
         el("p", {
             className: "detail-note",
-            text: "設定は自動で保存され、Google アカウントに同期されます。",
+            text: "設定は自動で保存されます。",
         })
     );
 }

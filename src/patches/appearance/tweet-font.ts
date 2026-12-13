@@ -18,10 +18,10 @@ export const tweetFontPatch: PatchDefinition = {
             key: "fontSize",
             type: "number",
             label: "文字サイズ",
-            description: "12〜24px の範囲で指定できます。",
+            description: "12〜124px の範囲で指定できます。",
             default: 15,
             min: 12,
-            max: 24,
+            max: 124,
             step: 1,
             unit: "px",
         },
@@ -36,7 +36,7 @@ export const tweetFontPatch: PatchDefinition = {
     apply({ settings, addStyle }) {
         const rawSize = Number(settings["fontSize"]);
         const fontSize = Number.isFinite(rawSize)
-            ? Math.min(Math.max(rawSize, 12), 24)
+            ? Math.min(Math.max(rawSize, 12), 124)
             : 15;
         const bold = settings["bold"] === true;
 

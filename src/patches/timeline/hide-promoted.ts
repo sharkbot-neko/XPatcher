@@ -10,7 +10,7 @@ export const hidePromotedPatch: PatchDefinition = {
     name: "プロモーションを非表示",
     description: "タイムラインに表示される広告・プロモーション投稿を非表示にします。",
     category: "timeline",
-    defaultEnabled: true,
+    defaultEnabled: false,
     apply({ addStyle }) {
         addStyle(`
             [data-testid="placementTracking"],

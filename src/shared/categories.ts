@@ -56,7 +56,7 @@ export function getCategoriesInUse(patchCategories: readonly string[]): PatchCat
             categories.push({
                 id,
                 name: id,
-                description: "未分類のカテゴリです。src/shared/categories.ts に追加できます。",
+                description: "未分類のカテゴリです。",
             });
         }
     }
