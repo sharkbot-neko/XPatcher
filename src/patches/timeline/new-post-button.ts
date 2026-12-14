@@ -61,7 +61,7 @@ export const newPostButtonPatch: PatchDefinition = {
             type: "boolean",
             label: "複数のボタンを 1 つにまとめる",
             description:
-                "追加するボタンが 2 つ以上あるとき、1 つのメニューボタンにまとめて表示します。",
+                "追加するボタンが 2 つ以上あるとき、1 つのボタンにまとめて表示します。",
             default: false
         }
     ],

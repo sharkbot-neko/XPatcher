@@ -5,3 +5,7 @@
 [href="/i/grok"] {
   display: none;
 }
+
+[aria-label="Grokのアクション"] {
+  display: none;
+}

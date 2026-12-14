@@ -2,9 +2,6 @@ import type { PatchDefinition } from "../../shared/patch.js";
 
 /**
  * ツイート本文の文字サイズ・太さを変更するパッチ。
- *
- * 設定（number / boolean）と CSS 注入のサンプルです。
- * 設定が変更されると、いったん破棄されてから新しい設定で再適用されます。
  */
 export const tweetFontPatch: PatchDefinition = {
     id: "appearance.tweet-font",
