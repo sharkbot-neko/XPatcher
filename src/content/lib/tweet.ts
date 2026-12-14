@@ -57,10 +57,6 @@ export function getTweets() {
 
 /**
  * ツイートの操作バー（返信・リポスト・いいねなどが並ぶ行）を取得します。
- *
- * 操作バー自体には安定した data-testid が無いため、
- * 返信ボタン（data-testid="reply"）から role="group" の親をたどって特定します。
- * aria-label は言語や件数で変わるので使いません。
  */
 export function getTweetActionBar(tweet: Tweet): HTMLElement | undefined {
     const tweetElement = tweet.tweetElement;
