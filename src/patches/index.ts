@@ -1,5 +1,6 @@
 import { CATEGORIES } from "../shared/categories.js";
 import type { PatchDefinition } from "../shared/patch.js";
+import { customCssPatch } from "./appearance/custom-css.js";
 import { tweetFontPatch } from "./appearance/tweet-font.js";
 import { hidePromotedPatch } from "./timeline/hide-promoted.js";
 import { muteKeywordsPatch } from "./timeline/mute-keywords.js";
@@ -21,6 +22,7 @@ export const PATCHES: readonly PatchDefinition[] = [
     muteKeywordsPatch,
     newPostButtonPatch,
     tweetFontPatch,
+    customCssPatch,
 ];
 
 export const PATCH_BY_ID: ReadonlyMap<string, PatchDefinition> = new Map(

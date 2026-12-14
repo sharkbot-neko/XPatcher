@@ -53,6 +53,7 @@ src/
 │   │   ├── hide-promoted.ts
 │   │   └── mute-keywords.ts
 │   └── appearance/
+│       ├── custom-css.ts
 │       └── tweet-font.ts
 ├── popup/
 │   └── index.ts            # ポップアップ UI
@@ -201,3 +202,4 @@ export const PATCHES: readonly PatchDefinition[] = [
 | プロモーションを非表示 | タイムライン | 広告・プロモーション投稿を非表示 |
 | キーワードミュート | タイムライン | 指定キーワードを含むツイートを非表示 |
 | ツイート本文の文字設定 | 見た目 | 本文の文字サイズ・太さを変更 |
+| カスタム CSS | 見た目 | ユーザーが入力した任意の CSS を X に適用 |
